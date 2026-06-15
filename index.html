@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Engagement Celebration</title>
+    <style>
+        /* ستايل فخم وبسيط (Premium & Minimal) */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: #0b0b0d; /* خلفية داكنة فخمة */
+            color: #ffffff;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            padding: 20px;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 450px;
+            width: 100%;
+            text-align: center;
+            animation: fadeIn 1.5s ease-in-out;
+        }
+
+        .header-title {
+            font-size: 14px;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            color: #dfb76c; /* لون ذهبي راقي */
+            margin-bottom: 25px;
+            font-weight: 300;
+        }
+
+        /* حاوية الفيديو للحفاظ على الأبعاد الطولية للموبايل */
+        .video-wrapper {
+            position: relative;
+            width: 100%;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.7);
+            border: 1px solid rgba(223, 183, 108, 0.2); /* إطار ذهبي خافت */
+            background-color: #121216;
+            aspect-ratio: 9 / 16;
+            margin-bottom: 30px;
+        }
+
+        video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .details-section {
+            margin-top: 10px;
+        }
+
+        .venue-title {
+            font-size: 22px;
+            color: #ffffff;
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+
+        .venue-sub {
+            font-size: 15px;
+            color: #a0a0a5;
+            font-weight: 400;
+            letter-spacing: 0.5px;
+        }
+
+        /* أنيميشن خفيف لدخول الصفحة */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="header-title">- ENGAGEMENT CELEBRATION -</div>
+
+        <div class="video-wrapper">
+            <video controls autoplay muted playsinline loop>
+                <source src="invitation-video.mp4" type="video/mp4">
+                متصفحك لا يدعم تشغيل الفيديو.
+            </video>
+        </div>
+
+        <div class="details-section">
+            <div class="venue-title">Ronza Wedding Hall</div>
+            <div class="venue-sub">Inside Al-Nasr Club</div>
+        </div>
+    </div>
+
+</body>
+</html>
